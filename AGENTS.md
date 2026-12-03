@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Notes for agents working on this repo. Edit this file; `CLAUDE.md` imports it.
+Notes for agents working on this repo. Edit this file for contributor instructions. `.claude/CLAUDE.md` imports it.
 
 ## Layout
 
@@ -36,7 +36,7 @@ From merged `main`, after bumping the version:
 4. OpenAI plugin directory: build the ZIP and upload it as a new version at platform.openai.com/plugins:
 
    ```bash
-   git archive --format=zip --output=/tmp/altair-openai-plugin.zip HEAD -- . ':!.github' ':!AGENTS.md' ':!CLAUDE.md'
+   git archive --format=zip --output=/tmp/altair-openai-plugin.zip HEAD -- . ':!.github' ':!AGENTS.md' ':!.claude'
    ```
 
    Keep `.mcp.json` at `https://altairworld.com/mcp/free`: OpenAI won't change an existing plugin's MCP URL, and its guidelines forbid selling digital services, so the plugin must not reach the paid `get_research_signals` tool on `/mcp`.
