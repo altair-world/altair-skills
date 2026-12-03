@@ -87,11 +87,16 @@ class PackageTests(unittest.TestCase):
             validate(self.root)
 
     def test_symlink_escape(self):
-        icon = self.root / ".claude-plugin/icon.png"
-        icon.unlink()
-        icon.symlink_to(pathlib.Path(__file__).resolve())
-        with self.assertRaisesRegex(PackageError, "inside the plugin root"):
-            validate(self.root)
+        self.edit_json(".codex-plugin/plugin.json", lambda data: data["interface"].update(
+            composerIcon="./fixture.txt"))
+        resource = self.root / "fixture.txt"
+        resource.write_text("test resource")
+        validate(self.root)
+        with tempfile.NamedTemporaryFile(suffix=".txt") as outside:
+            resource.unlink()
+            resource.symlink_to(outside.name)
+            with self.assertRaisesRegex(PackageError, "inside the plugin root"):
+                validate(self.root)
 
     def test_marketplace_root_drift(self):
         def change(data):

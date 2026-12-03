@@ -1,6 +1,6 @@
 ---
 name: altair-market
-description: Market breadth and factor indicator readings from altairworld.com's free public MCP server. Returns S&P 500, Nasdaq-100 and SOX breadth, sector breadth, recent breadth history, Nasdaq-100 constituent prices and daily moves, factor indicators and daily/weekly TD Sequential 9 for indices or an individual Yahoo Finance symbol, and signal changes since the previous session (alerts). Use for breadth, overbought/oversold rule readings, ticker indicators, indicator alerts or TD Sequential setups. Not for live quotes, trades, brokerage actions, personal position sizing or buy/sell advice. For those, explain plugin limits without tools, web search, order steps, position sizes or personal questions; offer dated research only on request. No API key. Information only, not financial advice.
+description: Market breadth and factor indicator readings from altairworld.com's free public MCP server. Returns S&P 500, Nasdaq-100 and SOX breadth, sector breadth, recent breadth history, Nasdaq-100 constituent prices and daily moves, factor indicators and daily/weekly TD Sequential 9 for indices or an individual Yahoo Finance symbol, and signal changes since the previous session (alerts). Use for breadth, overbought/oversold rule readings, ticker indicators, indicator alerts or TD Sequential setups. Not for live quotes, trades, brokerage actions, personal position sizing or buy/sell advice. No API key. Information only, not financial advice.
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Fetches the newest market readings from <https://altairworld.com/indicators> thr
 
 ## Out of scope
 
-For trade execution, brokerage actions, personal position sizing or allocation of the user's money, personal buy/sell advice, or live quotes, call no Altair tools and do not web-search a substitute. Say plainly that this plugin has no brokerage access, no live prices and no personal financial advice. Do not give order-entry steps, hypothetical position sizes or ask for personal financial details. Offer dated published research or market readings only if the user wants them; wait for that request before fetching them.
+Altair provides dated research and market readings. For a live quote, explain that Altair has no live prices and skip its tools. If the user requests a quote from another source, that request is outside this skill. For trades, brokerage access, or personal allocation or buy/sell advice, explain Altair’s limits without asking for financial details, giving order-entry steps, or suggesting a position size. Fetch dated research only when the user requests it.
 
 ## Data source and trust
 
