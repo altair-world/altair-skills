@@ -32,11 +32,11 @@ From merged `main`, after bumping the version:
 
 1. GitHub: `gh skill publish --tag vX.Y.Z` (validates the skill and creates the release).
 2. ClawHub, once per skill folder (replace `<skill>` with `altair-research` or `altair-market`): `clawhub skill publish skills/<skill> --slug <skill> --owner altair-world --version X.Y.Z --changelog "<what changed>" --source-repo altair-world/altair-skills --source-commit "$(git rev-list -n1 vX.Y.Z)" --source-ref vX.Y.Z --source-path skills/<skill>`. `--source-repo` needs `--source-commit`. Published versions can't be replaced, and the new version stays private until ClawHub's security scan passes.
-3. Claude directory: the submission at claude.ai/directory/manage tracks the `v*` tag set in its settings; point it at the new tag, wait for the scan, then Publish. While a version waits for an Anthropic reviewer, leave it; move the tag after it is published so the queue position isn't lost.
+3. Claude directory: submit the `plugins/altair` folder at claude.ai/directory/manage. Validate it with `claude plugin validate --profile directory plugins/altair`. Keep its manifest and MCP configuration in sync with the root and update its Markdown instructions when tool behavior changes. Select the release tag containing that folder, wait for the scan, then Publish. While a version waits for an Anthropic reviewer, leave it; move the tag after it is published so the queue position isn't lost.
 4. OpenAI plugin directory: build the ZIP and upload it as a new version at platform.openai.com/plugins:
 
    ```bash
-   git archive --format=zip --output=/tmp/altair-openai-plugin.zip HEAD -- . ':!.github' ':!AGENTS.md' ':!.claude'
+   git archive --format=zip --output=/tmp/altair-openai-plugin.zip HEAD -- . ':!.github' ':!AGENTS.md' ':!.claude' ':!plugins/altair'
    ```
 
    Keep `.mcp.json` at `https://altairworld.com/mcp/free`: OpenAI won't change an existing plugin's MCP URL, and its guidelines forbid selling digital services, so the plugin must not reach the paid `get_research_signals` tool on `/mcp`.

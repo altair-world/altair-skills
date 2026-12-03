@@ -39,6 +39,8 @@ claude plugin marketplace add altair-world/altair-skills
 claude plugin install altair@altair-skills
 ```
 
+The [Claude directory package](plugins/altair/README.md) runs both skills through the public MCP connection without local scripts.
+
 The Claude Code plugin ships both skills and also adds the free `altair` MCP server (no key needed).
 
 GitHub CLI: `gh skill install altair-world/altair-skills altair-research`. OpenClaw, from [ClawHub](https://clawhub.ai): `clawhub install altair-research`. Or copy `skills/altair-research` into your agent's skills folder.
