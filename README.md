@@ -4,7 +4,7 @@ Agent skills from [Altair AI](https://altairworld.com): `altair-research` for st
 
 Docs site: [altair-world.github.io/altair-skills](https://altair-world.github.io/altair-skills/), built by GitHub Pages from this README on `main`.
 
-Both skills are for dated published research and market readings. They have no brokerage access or live prices and do not provide personal buy/sell advice or position sizing. For those requests, they explain the limitation without fetching research or web-searching a substitute, and offer dated research only if requested.
+Both skills are for dated published research and market readings. They have no brokerage access or live prices and do not provide personal buy/sell advice or position sizing. When a user asks for a live quote from another source, Altair leaves the quote to that source. It fetches dated research when requested.
 
 ## altair-research
 
@@ -45,7 +45,7 @@ GitHub CLI: `gh skill install altair-world/altair-skills altair-research`. OpenC
 
 Needs Python 3.8+ and internet access. No API key or sign-in.
 
-For Codex, the skills CLI installs the selected skill; no separately configured MCP connection in your client is needed because the Python helpers call Altair's public MCP endpoint directly. This repository also includes a [Codex compatibility plugin manifest](https://developers.openai.com/plugins/build/plugins) that bundles both skills and the free MCP connection. Local packaging support does not mean a submitted version is already available in the public directory; see Listings below for the submission status.
+For Codex, the skills CLI installs the selected skill; no separately configured MCP connection in your client is needed because the Python helpers call Altair's public MCP endpoint directly. This repository also includes a [Codex compatibility plugin manifest](https://developers.openai.com/plugins/build/plugins) that bundles both skills and the free MCP connection.
 
 ### Run it yourself
 
@@ -165,9 +165,7 @@ Market data comes from Altair AI, the publisher of this skill, through the read-
 | skills.sh | [listing](https://www.skills.sh/altair-world/altair-skills/altair-research) | [listing](https://www.skills.sh/altair-world/altair-skills/altair-market) |
 | ClawHub | [listing](https://clawhub.ai/altair-world/skills/altair-research) | [listing](https://clawhub.ai/altair-world/skills/altair-market) |
 | LobeHub | [listing](https://lobehub.com/skills/altair-world-altair-skills-altair-research) | [listing](https://lobehub.com/skills/altair-world-altair-skills-altair-market) |
-| GitHub (`gh skill`) | [v1.4.0 release](https://github.com/altair-world/altair-skills/releases/tag/v1.4.0) | same release |
-
-The plugin is also submitted to the Claude directory and the OpenAI plugin directory (ChatGPT and Codex). Both are reviewing version 1.0.0, which has only altair-research; 1.1.1, which adds altair-market, follows once they approve it. SkillsMP indexes public GitHub repos on its own schedule and hasn't listed this one yet.
+| GitHub (`gh skill`) | [latest release](https://github.com/altair-world/altair-skills/releases/latest) | same release |
 
 ## Disclaimer
 

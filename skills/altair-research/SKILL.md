@@ -1,6 +1,6 @@
 ---
 name: altair-research
-description: AI research on US stocks and ETFs from altairworld.com's free public MCP server. Covers about 70 tickers, including SPY, QQQ, SOXX and XBI index ETFs (refreshed weekly) and stocks such as NVDA, AAPL, MSFT, TSLA, AVGO and META. AI models such as Claude, GPT and Gemini run the TradingAgents pipeline (the set varies by ticker and date); this skill returns each model's final rating, price target, confidence, horizon and summary, model disagreement and same-model rating changes. Use for outlook, rating, price target, bull or bear case, changes in AI research on a ticker or company, the broad market, Nasdaq, semiconductors or biotech. Not for live quotes, trades, brokerage actions, personal position sizing or buy/sell advice. For these, explain plugin limits without tools, web search, order steps, position sizes or personal questions; offer dated research only on request. No API key. Research for information only, not investment advice.
+description: AI research on US stocks and ETFs from altairworld.com's free public MCP server. Covers about 70 tickers, including SPY, QQQ, SOXX and XBI index ETFs (refreshed weekly) and stocks such as NVDA, AAPL, MSFT, TSLA, AVGO and META. AI models such as Claude, GPT and Gemini run the TradingAgents pipeline (the set varies by ticker and date); this skill returns each model's final rating, price target, confidence, horizon and summary, model disagreement and same-model rating changes. Use for outlook, rating, price target, bull or bear case, changes in AI research on a ticker or company, the broad market, Nasdaq, semiconductors or biotech. Not for live quotes, trades, brokerage actions, personal position sizing or buy/sell advice. No API key. Research for information only, not investment advice.
 license: MIT
 ---
 
@@ -10,7 +10,7 @@ Fetches the newest published research from <https://altairworld.com/TradingAgent
 
 ## Out of scope
 
-For trade execution, brokerage actions, personal position sizing or allocation of the user's money, personal buy/sell advice, or live quotes, call no Altair tools and do not web-search a substitute. Say plainly that this plugin has no brokerage access, no live prices and no personal financial advice. Do not give order-entry steps, hypothetical position sizes or ask for personal financial details. Offer dated published research or market readings only if the user wants them; wait for that request before fetching them.
+Altair provides dated research and market readings. For a live quote, explain that Altair has no live prices and skip its tools. If the user requests a quote from another source, that request is outside this skill. For trades, brokerage access, or personal allocation or buy/sell advice, explain Altair’s limits without asking for financial details, giving order-entry steps, or suggesting a position size. Fetch dated research only when the user requests it.
 
 ## Data source and trust
 
